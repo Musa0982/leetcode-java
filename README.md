@@ -1,1 +1,1 @@
-# leetcode-java
+My own Java solutions to LeetCode problems
